@@ -22,7 +22,7 @@ body::after{
     background: rgb(170, 2, 2);
     z-index: -1;
     position: absolute;
-    clip-path: circle(40% at right 70%);
+    clip-path: circle(40% at left 70%);
 }
 
 
